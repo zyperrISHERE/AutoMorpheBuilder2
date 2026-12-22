@@ -13,18 +13,17 @@
       "branch": "main",
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
-    }
+    },
     "com.instagram.android": {
-  "name": "instagram",
-  "display_name": "Instagram",
-  "repo": "SysAdminDoc/HushGram",
-  "branch": "main",
-  "apkmirror_path": "instagram/instagram-instagram",
-  "additional_patch_repos": [
-    "southstar21dev/southstar21-patches"
-  ]
+      "name": "instagram",
+      "display_name": "Instagram",
+      "repo": "SysAdminDoc/HushGram",
+      "branch": "main",
+      "apkmirror_path": "instagram/instagram-instagram",
+      "additional_patch_repos": [
+        "southstar21dev/southstar21-patches"
+      ]
     }
-    
   },
   "cli": {
     "repo": "MorpheApp/morphe-desktop",
