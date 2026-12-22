@@ -1,7 +1,4 @@
 {
-  "preferred_arch": "arm64-v8a",
-  "auto_update_urls": true,
-  "telegram_changelog": "full",
   "patch_repos": {
     "com.google.android.youtube": {
       "name": "youtube",
@@ -52,7 +49,9 @@
       "branch": "main",
       "apkmirror_path": "mozilla/firefox",
       "display_name": "Firefox",
-      "additional_patch_repos": ["d0nj/morphe-patches"]
+      "additional_patch_repos": [
+        "d0nj/morphe-patches"
+      ]
     },
     "com.flightradar24free": {
       "name": "flightradar24",
@@ -66,5 +65,8 @@
     "repo": "MorpheApp/morphe-desktop",
     "branch": "main"
   },
+  "preferred_arch": "arm64-v8a",
+  "auto_update_urls": true,
+  "telegram_changelog": "full",
   "download_urls": {}
 }
