@@ -13,5 +13,14 @@
       "branch": "main",
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
-    },
-    
+    }
+  },
+  "cli": {
+    "repo": "MorpheApp/morphe-desktop",
+    "branch": "main"
+  },
+  "preferred_arch": "arm64-v8a",
+  "auto_update_urls": true,
+  "telegram_changelog": "full",
+  "download_urls": {}
+}
